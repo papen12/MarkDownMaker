@@ -6,7 +6,7 @@ st.title("Conversor a MarkDown para IA")
 
 st.subheader("Cargar documento pdf,txt,word")
 
-file=st.file_uploader("Agregue archivo",type=["txt","pdf","docx"])
+file=st.file_uploader("Agregue archivo",type=["txt","pdf","docx", "xlsx"])
 
 def ValidateFile(archivo):
     if archivo is None:  return False
